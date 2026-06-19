@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="reacthwhost.client/reacthwhost.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="ReactHWHost.Server/ReactHWHost.Server.csproj" />
+</Solution>
